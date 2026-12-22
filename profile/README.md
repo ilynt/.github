@@ -34,7 +34,7 @@ The pipelines behind our own products, built around your documents, systems and 
 
 | Repository | |
 | :-- | :-- |
-| [`ai-urun-radari`](https://github.com/ilynt/ai-urun-radari) | Source of [Radar](https://radar.ilyntlabs.com): a Google Apps Script bot and a Next.js website. |
+| [`radar`](https://github.com/ilynt/radar) | Source of [Radar](https://radar.ilyntlabs.com): a Google Apps Script bot and a Next.js website. |
 | [`awesome-turkish-datasets`](https://github.com/ilynt/awesome-turkish-datasets) | The dataset catalog and its [website](https://awesome-turkish-datasets.ilyntlabs.com). Suggestions are welcome. |
 | [`web`](https://github.com/ilynt/web) | Source of [ilyntlabs.com](https://ilyntlabs.com). Next.js; one typed content layer feeds the pages, structured data, sitemap and `llms.txt`. |
 
