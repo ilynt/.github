@@ -1,6 +1,6 @@
-<a href="https://ilyntlabs.com"><img src="https://ilyntlabs.com/opengraph-image" alt="Ilynt Labs — AI products, datasets and systems, shipped." width="100%"></a>
+<a href="https://ilyntlabs.com"><img src="https://ilyntlabs.com/opengraph-image" alt="ILYNT Labs — AI products, datasets and systems, shipped." width="100%"></a>
 
-# Ilynt Labs
+# ILYNT Labs
 
 **Independent AI product & R&D studio — Türkiye.**
 We build AI products, datasets and systems — and ship them.
