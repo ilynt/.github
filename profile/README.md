@@ -13,9 +13,10 @@ Every product, dataset and experiment gets the next number and a state.
 
 | No. | Work | Type | State |
 | :-- | :-- | :-- | :-- |
-| `IL-001` | **[Sinyra](https://ilyntlabs.com/products/sinyra)**<br><sub>Daily AI product launch briefing in Turkish — 50+ sources, ranked by impact, weekdays at 18:00.</sub> | Product | 🟢 Live |
+| `IL-001` | **[Radar](https://radar.ilyntlabs.com)** (AI Ürün Radarı)<br><sub>Free daily email newsletter in Turkish: new AI products, features and models from 39 sources, on weekdays between 18:00 and 19:00 (Türkiye time). Previously Sinyra.</sub> | Product | 🟢 Live |
 | `IL-002` | **[Turkish tool-calling dataset](https://ilyntlabs.com/lab/turkish-tool-calling-dataset)**<br><sub>Training and evaluation data for models that call tools from Turkish requests.</sub> | Dataset | 🟠 In development |
-| `IL-003` | ▍ | | Next entry |
+| `IL-003` | **[Awesome Turkish Datasets](https://awesome-turkish-datasets.ilyntlabs.com)**<br><sub>A searchable, verified catalog of Turkish text, speech and vision datasets.</sub> | Open source | 🟢 Live |
+| `IL-004` | ▍ | | Next entry |
 
 [Full index →](https://ilyntlabs.com/lab) · [Changelog →](https://ilyntlabs.com/changelog)
 
@@ -33,6 +34,8 @@ The pipelines behind our own products, built around your documents, systems and 
 
 | Repository | |
 | :-- | :-- |
+| [`ai-urun-radari`](https://github.com/ilynt/ai-urun-radari) | Source of [Radar](https://radar.ilyntlabs.com): a Google Apps Script bot and a Next.js website. |
+| [`awesome-turkish-datasets`](https://github.com/ilynt/awesome-turkish-datasets) | The dataset catalog and its [website](https://awesome-turkish-datasets.ilyntlabs.com). Suggestions are welcome. |
 | [`web`](https://github.com/ilynt/web) | Source of [ilyntlabs.com](https://ilyntlabs.com). Next.js; one typed content layer feeds the pages, structured data, sitemap and `llms.txt`. |
 
 Datasets are published on [Hugging Face](https://huggingface.co/ilynt) as they are released.
